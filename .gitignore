@@ -1,0 +1,23 @@
+# Environment secrets and local data
+.env
+backend/.env
+frontend/.env
+backend/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Frontend build artifacts and installed packages
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local editor/OS metadata
+.DS_Store
+.idea/
+.vscode/
